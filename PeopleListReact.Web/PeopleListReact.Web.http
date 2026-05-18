@@ -1,0 +1,6 @@
+@PeopleListReact.Web_HostAddress = http://localhost:5105
+
+GET {{PeopleListReact.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
